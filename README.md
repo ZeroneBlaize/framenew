@@ -1,11 +1,11 @@
 # FrameNew (`instagram-clone-project-new`)
 
-Modern 2026 **MERN / Full-Stack TypeScript** visual social, stories, reels, and creator feed platform â€” upgraded from a static 2023 CodeSandbox template into a production-structured, MIT-licensed end-to-end application with runtime security guardrails.
+Modern 2026 **MERN / Full-Stack TypeScript** visual social, stories, reels, and creator feed platform Ã¢â‚¬â€ upgraded from a static 2023 CodeSandbox template into a production-structured, MIT-licensed end-to-end application with runtime security guardrails.
 
 > **Disclaimer**: FrameNew is an independent open-source educational clone and is not affiliated with or endorsed by Meta Platforms, Inc. or Instagram. See [`LICENSING.md`](LICENSING.md) for asset provenance and trademark hygiene.
 
 ## Preview
-| Dark Mode â€” Feed, Stories & Guardrail Card | Light Mode â€” Creator Insights & Safety Health |
+| Dark Mode Ã¢â‚¬â€ Feed, Stories & Guardrail Card | Light Mode Ã¢â‚¬â€ Creator Insights & Safety Health |
 | :---: | :---: |
 | ![FrameNew Dark Mode Feed](docs/screenshots/feed-dark.png) | ![FrameNew Light Mode Insights](docs/screenshots/insights-light.png) |
 
@@ -23,7 +23,7 @@ Modern 2026 **MERN / Full-Stack TypeScript** visual social, stories, reels, and 
 - **Backend (`server/`)**: Node.js 24 LTS, Express 5, TypeScript, Zod, Helmet, Express Rate Limit, Multer 2, JWT + Bcryptjs.
 - **Database Layer (`server/src/db/`)**:
   - **MongoDB + Mongoose** (`MONGODB_URI` set, or `docker compose up -d` via [`docker-compose.yml`](docker-compose.yml)) for full MERN mode.
-  - **Zero-config Embedded SQLite (`node:sqlite`)** when `MONGODB_URI` is empty â€” starts and persists immediately on `npm run dev` with seeded creators, posts, reels, stories, DMs, and notifications.
+  - **Zero-config Embedded SQLite (`node:sqlite`)** when `MONGODB_URI` is empty Ã¢â‚¬â€ starts and persists immediately on `npm run dev` with seeded creators, posts, reels, stories, DMs, and notifications.
 
 ## Features
 - **Authentication & Demo Switcher**: Register, sign in with JWT, or launch instantly via 1-click demo accounts (`@alex_rivera`, `@maya_chen`).
@@ -65,4 +65,4 @@ npm run verify          # Runs all checks above in sequence
 
 ## Contact
 
-Questions, feedback, or collaboration: [sahildeshpande1098+github@gmail.com](mailto:sahildeshpande1098+github@gmail.com).
+Questions, feedback, or collaboration: [sahildeshpande1098+framenew@gmail.com](mailto:sahildeshpande1098+framenew@gmail.com).
