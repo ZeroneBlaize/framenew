@@ -65,4 +65,4 @@ npm run verify          # Runs all checks above in sequence
 
 ## Contact
 
-Questions, feedback, or collaboration: [sahildeshpande1098+framenew@gmail.com](mailto:sahildeshpande1098+framenew@gmail.com).
+Questions, feedback, or collaboration: [zeroneblaize+github@gmail.com](mailto:zeroneblaize+github@gmail.com).
