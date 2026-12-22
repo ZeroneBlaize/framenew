@@ -1,7 +1,7 @@
 # Licensing, Trademark Hygiene & Asset Provenance
 
 ## 1. Project License
-**FrameNew** (`instagram-clone-project-new`) is licensed under the **MIT License** (see [`LICENSE`](LICENSE)).
+**FrameNew** (`framenew`) is licensed under the **MIT License** (see [`LICENSE`](LICENSE)).
 
 ## 2. Trademark & Brand Hygiene
 This repository is an independent, educational, open-source visual social platform inspired by modern social creator feeds.

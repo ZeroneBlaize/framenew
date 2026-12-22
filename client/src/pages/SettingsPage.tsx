@@ -71,7 +71,7 @@ export function SettingsPage() {
           Licensing & Trademark Notice
         </div>
         <p className="text-xs leading-relaxed text-[var(--text-muted)]">
-          FrameNew (`instagram-clone-project-new`) is licensed under the MIT License (2026 Sahil Deshpande). All brand graphics, icons (`lucide-react`), and seed artwork are MIT-compatible and contain no Meta Platforms or Instagram trademarked assets.
+          FrameNew (`framenew`) is licensed under the MIT License (2026 Sahil Deshpande). All brand graphics, icons (`lucide-react`), and seed artwork are MIT-compatible and contain no Meta Platforms or Instagram trademarked assets.
         </p>
       </section>
     </div>
