@@ -57,21 +57,21 @@ export function SettingsPage() {
           Active Security & Safety Guardrails
         </div>
         <ul className="list-disc pl-5 space-y-1.5 text-xs text-[var(--text-muted)]">
-          <li>Helmet strict HTTP security headers & CSP directives.</li>
-          <li>Sliding-window rate limiters with `429 Retry-After` bounded backoff on the client.</li>
-          <li>Zod runtime schema validation + DOMPurify & HTML stripping against XSS.</li>
-          <li>Magic-byte binary inspection (`FF D8 FF`, `89 50 4E 47`, `RIFF WEBP`) on all uploaded images.</li>
-          <li>Automated secret/PII leak blocking (`ghp_`, `AKIA`, `sk-`, private keys, SSN patterns).</li>
+          <li>Helmet strict HTTP security headers &amp; CSP directives.</li>
+          <li>Sliding-window rate limiters with <code>429 Retry-After</code> bounded backoff on the client.</li>
+          <li>Zod runtime schema validation + DOMPurify &amp; HTML stripping against XSS.</li>
+          <li>Magic-byte binary inspection (<code>FF D8 FF</code>, <code>89 50 4E 47</code>, <code>RIFF WEBP</code>) on all uploaded images.</li>
+          <li>Automated secret/PII leak blocking (<code>ghp_</code>, <code>AKIA</code>, <code>sk-</code>, private keys, SSN patterns).</li>
         </ul>
       </section>
 
       <section className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5 space-y-2">
         <div className="flex items-center gap-2 text-sm font-bold">
           <Scale className="h-4 w-4 text-[var(--accent)]" />
-          Licensing & Trademark Notice
+          Licensing &amp; Trademark Notice
         </div>
         <p className="text-xs leading-relaxed text-[var(--text-muted)]">
-          FrameNew (`framenew`) is licensed under the MIT License (2026 Sahil Deshpande). All brand graphics, icons (`lucide-react`), and seed artwork are MIT-compatible and contain no Meta Platforms or Instagram trademarked assets.
+          FrameNew (<code>framenew</code>) is licensed under the MIT License (2026 Sahil Deshpande). All brand graphics, icons (<code>lucide-react</code>), and seed artwork are MIT-compatible and contain no Meta Platforms or Instagram trademarked assets.
         </p>
       </section>
     </div>
